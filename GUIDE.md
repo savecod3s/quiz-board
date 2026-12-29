@@ -4,7 +4,7 @@
 
 ## English
 
-**Open the website:** https://oskarpott.github.io/quiz-board/ (you need no account)
+**Open the website:** https://savecod3s.github.io/quiz-board/ (you need no account)
 
 ### Make a game
 1. Click **New game** and give it a title. To see a finished one first, click **Add sample game**.
@@ -34,7 +34,7 @@ Games are saved only in the browser you made them in. Click **Export** to get a 
 
 ## Svenska
 
-**Öppna webbplatsen:** https://oskarpott.github.io/quiz-board/ (du behöver inget konto)
+**Öppna webbplatsen:** https://savecod3s.github.io/quiz-board/ (du behöver inget konto)
 
 ### Skapa ett spel
 1. Klicka på **Nytt spel** och ge det ett namn. Vill du se ett färdigt först klickar du på **Lägg till exempelspel**.

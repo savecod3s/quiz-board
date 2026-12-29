@@ -2,7 +2,7 @@
 
 Make a quiz board with text, images and sound, then play it with teams on a big screen. In English and Swedish.
 
-**Website:** https://oskarpott.github.io/quiz-board/
+**Website:** https://savecod3s.github.io/quiz-board/
 
 The guide for people who make and host games is in [GUIDE.md](GUIDE.md).
 
